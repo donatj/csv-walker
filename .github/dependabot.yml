@@ -5,6 +5,10 @@ updates:
     schedule:
       interval: quarterly
     versioning-strategy: increase
+    groups:
+      oxc:
+        patterns:
+          - "ox*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
